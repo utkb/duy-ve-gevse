@@ -9,12 +9,12 @@
     "dosya":      "tam.mp3"
   },
   {
-    "id":         "masa",
-    "label":      "Masa Başı",
-    "labelShort": "Masa Başı",
-    "labelLong":  "Masa başı sürümü",
-    "dur":        "~12 dk",
+    "id":         "mitchell",
+    "label":      "Mitchell için Türkçe Yönergeler",
+    "labelShort": "Türkçe Mitchell",
+    "labelLong":  "Mitchell Gevşeme Yöntemi için Türkçe Yönergeler",
+    "dur":        "~24 dk",
     "icon":       "◎",
-    "dosya":      "masa.mp3"
+    "dosya":      "original_mitchell_tr_v1.mp3"
   }
 ]
