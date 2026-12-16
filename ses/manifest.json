@@ -13,7 +13,7 @@
     "label":      "Deneysel - Mitchell",
     "labelShort": "Mitchell",
     "labelLong":  "Asıl Yönergeler - 5 dk boşluklu",
-    "dur":        "~24 dk",
+    "dur":        "5 dk - ~24 dk - 5dk",
     "icon":       "🔵",
     "dosya":      "deneysel_mitchell_v2.mp3"
   },
@@ -22,7 +22,7 @@
     "label":      "Deneysel - Uyarlama",
     "labelShort": "Uyarlanmış",
     "labelLong":  "Uyarlanmış Yönergeler - 5 dk boşluklu",
-    "dur":        "~24 dk",
+    "dur":        "5 dk - ~24 dk - 5dk",
     "icon":       "🟢",
     "dosya":      "deneysel_uyarlama_mitchell_v3.mp3"
   },
