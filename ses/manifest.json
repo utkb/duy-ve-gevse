@@ -9,6 +9,24 @@
     "dosya":      "tam.mp3"
   },
   {
+    "id":         "Original",
+    "label":      "Deneysel - Mitchell",
+    "labelShort": "Mitchell",
+    "labelLong":  "Asıl Yönergeler - 5 dk boşluklu",
+    "dur":        "~24 dk",
+    "icon":       "🔵",
+    "dosya":      "deneysel_mitchell_v2.mp3"
+  },
+  {
+    "id":         "Modified",
+    "label":      "Deneysel - Uyarlama",
+    "labelShort": "Uyarlanmış",
+    "labelLong":  "Uyarlanmış Yönergeler - 5 dk boşluklu",
+    "dur":        "~24 dk",
+    "icon":       "🟢",
+    "dosya":      "deneysel_uyarlama_mitchell_v3.mp3"
+  },
+  {
     "id":         "mitchell",
     "label":      "Mitchell için Türkçe Yönergeler",
     "labelShort": "Türkçe Mitchell",
